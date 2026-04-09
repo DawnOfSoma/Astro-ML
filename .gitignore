@@ -1,0 +1,15 @@
+*.json
+*.csv
+*.dat
+*.zip
+*.pdf
+*.txt
+*.spydata
+SDSS_fits_cutout-master/
+candels/
+data/
+decals/
+GSWLC/
+*.png
+*.jpg
+*.xlsx
